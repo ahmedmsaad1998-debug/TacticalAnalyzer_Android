@@ -1,0 +1,28 @@
+[tool.briefcase]
+project_name = "Anyliteko"
+bundle = "com.techa.anyliteko"
+version = "3.2.0"
+description = "Anyliteko v3.2 - Tactical Analyzer"
+authors = [
+    {name = "TechA", email = "ahmed.m.saad1998@gmail.com"},
+]
+license = "MIT"
+license-files = ["LICENSE"]
+
+[tool.briefcase.app.tacticalanalyzer]
+formal_name = "Anyliteko"
+description = "Anyliteko v3.2 - Tactical Analyzer"
+sources = ["src/tacticalanalyzer"]
+requires = [
+    "numpy",
+    "opencv-python-headless",
+    "psutil",
+]
+
+[tool.briefcase.app.tacticalanalyzer.android]
+requires = [
+    "toga-android~=0.4.0",
+]
+build_gradle_dependencies = [
+    "com.google.android.material:material:1.12.0",
+]
